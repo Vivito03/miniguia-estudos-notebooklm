@@ -20,14 +20,28 @@ O objetivo da pesquisa é simples: oferecer fontes simples de alguns artigos sob
 
  Inserindo as fontes no NotebookLM, recebi a sugestão de duas perguntas que achei relevantes no início da pesquisa:
 
- - Quais são as principais fontes de dados sobre riqueza citadas?
- - Como a desigualdade no Brasil se compara à média global?
+ - Quais são as principais fontes de dados sobre riqueza citadas? 
+ 
+   [Resposta](/prints/printfontesdados.png)
+ 
+ - Como a desigualdade no Brasil se compara à média global? 
+ 
+   [Resposta](/prints/printmediaglobal.png)
 
 Após isso, decidi realizar algumas perguntas principais:
 
-- Quais são os motivos para a existência da desigualdade na distribuição de riqueza no mundo?
+- Quais são os motivos para a existência da desigualdade na distribuição de riqueza no mundo? 
+
+  [Resposta](/prints/printmotivos.png)
+
 - Quais seriam algumas maneiras propostas para acabar com a distribuição desigual de fortunas?
-- Que outros assuntos e temáticas seriam relevantes para complementar o conhecimento sobre o tema?
+
+  [Resposta](/prints/printpropacabar.png)
+
+- Que outros assuntos e temáticas seriam relevantes para complementar o conhecimento sobre o tema? 
+
+  [Resposta](/prints/printoutrostemas.png)
+
 
 # Guia de Estudos
 
